@@ -1,36 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
+import { Button } from "@/components/ui/button";
 
-// Baseline error boundary: a render error inside a route shows a recoverable screen
-// instead of a blank page. `reset` re-renders the segment without a full reload.
-export default function Error({
-  error,
-  reset,
-}: {
-  error: Error & { digest?: string };
-  reset: () => void;
-}) {
-  useEffect(() => {
-    console.error(error);
-  }, [error]);
-
-  return (
-    <main
-      role="alert"
-      className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center"
-    >
-      <h1 className="text-balance text-3xl font-semibold tracking-tight">Something went wrong</h1>
-      <p className="max-w-md text-pretty text-muted-foreground">
-        An unexpected error interrupted this page. You can try again.
-      </p>
-      <button
-        type="button"
-        onClick={reset}
-        className="inline-flex h-10 items-center rounded-lg bg-primary px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-      >
-        Try again
-      </button>
-    </main>
-  );
+export default function ErrorPage({ reset }: { error: Error & { digest?: string }; reset: () => void }) {
+  return <main id="main" className="sky-grid flex min-h-dvh items-center justify-center px-6 py-20"><div className="max-w-lg rounded-3xl bg-white p-10"><h1 className="display text-5xl font-bold text-primary">Something went wrong</h1><p className="mt-5 text-lg font-bold text-foreground">We couldn’t load this page. Please try again.</p><Button onClick={reset} className="mt-7 min-h-11 rounded-full px-6 font-black">Try again</Button></div></main>;
 }

@@ -23,6 +23,15 @@ import {
   uniqueIndex,
 } from "drizzle-orm/pg-core";
 
+export const teamApplications = pgTable("team_applications", {
+  id: text("id").primaryKey().$defaultFn(() => crypto.randomUUID()),
+  name: text("name").notNull(),
+  university: text("university").notNull(),
+  motivation: text("motivation").notNull(),
+  telegram: text("telegram").notNull(),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});
+
 // ─── Authentication (managed by the auth library — do not modify) ─────────────
 
 export const user = pgTable(

@@ -1,30 +1,21 @@
-<!-- OWNER: Design / Build · READERS: Build, Landing, SEO -->
 # Design System
 
-The **committed** visual direction. Build / Landing / Design MUST follow this so the
-product stays consistent. Change it deliberately, and commit the change.
-
 ## Direction
-{{one-line aesthetic — e.g. "clean editorial, trust-blue, generous whitespace"}}
+ELISE’s sky-blue student poster translated into an inviting website, with white window frames, playful stars and original photographs.
 
 ## Palette
-| Token | Value |
-|-------|-------|
-| background | {{#fff}} |
-| surface | {{}} |
-| text / muted | {{}} |
-| border | {{}} |
-| primary | {{}} |
-| accent | {{}} |
-| success / warning / danger | {{}} |
+- Sky blue: #48b5f0
+- Deep blue: #0875b1
+- Ink: #123c58
+- Paper: #ffffff
+- Pale blue: #e6f6ff
 
 ## Typography
-- Headings: {{font}}
-- Body: {{font}}
+- Headings: Fredoka
+- Body: Nunito
 
 ## Tokens & primitives
-- Radius / shadow / spacing rhythm: {{}}
-- Shared components: {{Button, Card, Input, …}}
+Rounded frames and controls, spacious layouts, white window outlines, and a subtle poster grid.
 
 ## Voice & tone
-{{how the product speaks — e.g. "plain, confident, no hype"}}
+Friendly, student-led, welcoming and direct.

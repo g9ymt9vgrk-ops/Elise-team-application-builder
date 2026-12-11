@@ -1,22 +1,21 @@
-<!-- OWNER: Build (with the user) · READERS: every agent · READ THIS FIRST -->
-# {{PROJECT_NAME}}
+# ELISE
 
-**One-liner:** {{what it is, in one sentence}}
+**One-liner:** A student-led community turning medical knowledge into meaningful action.
 
 ## Goal
-{{the outcome the user actually wants}}
+Introduce ELISE and invite students to apply to its team.
 
 ## Target users
-{{who it's for}}
+University students interested in medical education, health awareness, communications, and research.
 
 ## Status
-- Stage: {{idea | building | live}}
-- Live URL: {{url or —}}
-- Repo: {{repo or —}}
+- Stage: building
+- Live URL: —
+- Repo: —
 
 ## What exists today
-<!-- Kept current by the Build agent after each build -->
-{{high-level list of built features}}
+- A responsive website featuring ELISE’s vision, mission, teams, original logo, photographs, and contact details.
+- A team application form that saves submissions and sends the details to ELISE’s contact email.
 
 ## Constraints / must-nots
-{{anything every agent must respect — brand rules, no-gos, tech limits}}
+- Use the original ELISE identity and source image as the visual reference.

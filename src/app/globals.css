@@ -120,26 +120,32 @@
    zero-install fallback.
    ──────────────────────────────────────────────────────────────────────────── */
 :root {
-  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sans: "Nunito Variable", sans-serif;
+  --font-display: "Fredoka Variable", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --background: #f9fdff;
+  --foreground: #123c58;
+  --card: #ffffff;
+  --card-foreground: #123c58;
+  --popover: #ffffff;
+  --popover-foreground: #123c58;
+  --primary: #0875b1;
+  --primary-foreground: #ffffff;
+  --secondary: #e6f6ff;
+  --secondary-foreground: #123c58;
+  --muted: #e6f6ff;
+  --muted-foreground: #47677a;
+  --accent: #dff4ff;
+  --accent-foreground: #123c58;
+  --destructive: #b32935;
+  --border: #bbdce9;
+  --input: #bbdce9;
+  --ring: #0875b1;
+  --sky: #48b5f0;
+  --deep-sky: #126a9c;
+  --paper: #ffffff;
+  --ink: #123c58;
+  --sun: #f7ca58;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -169,20 +175,20 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: #102f43;
+  --foreground: #effaff;
+  --card: #17435b;
+  --card-foreground: #effaff;
+  --popover: #17435b;
+  --popover-foreground: #effaff;
+  --primary: #91d9ff;
+  --primary-foreground: #123c58;
+  --secondary: #24536b;
+  --secondary-foreground: #effaff;
+  --muted: #24536b;
+  --muted-foreground: #c5e1ef;
+  --accent: #24536b;
+  --accent-foreground: #effaff;
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
@@ -201,6 +207,20 @@
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
+
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+::selection { background: var(--sun); color: var(--ink); }
+.display { font-family: var(--font-display); }
+.sky-grid {
+  background-color: var(--sky);
+  background-image: linear-gradient(to right, rgb(255 255 255 / 0.12) 1px, transparent 1px), linear-gradient(to bottom, rgb(255 255 255 / 0.12) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.paper-window { border: 2px solid var(--paper); border-radius: 16px; overflow: hidden; }
+.window-bar { height: 34px; border-bottom: 2px solid var(--paper); display: flex; align-items: center; padding: 0 13px; gap: 7px; }
+.window-bar span { display: block; width: 10px; height: 10px; border: 1.5px solid var(--paper); border-radius: 50%; }
+.starburst { color: var(--paper); font-family: var(--font-display); line-height: 1; }
 
 @layer base {
   * {

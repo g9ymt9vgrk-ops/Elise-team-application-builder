@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import "@fontsource-variable/fredoka";
+import "@fontsource-variable/nunito";
 import "./globals.css";
 
 // You MAY adjust the metadata and add fonts to match your design.
@@ -16,8 +18,9 @@ import "./globals.css";
 // Give each page its own title, description and `openGraph` (title, description,
 // images) in the page's own `metadata`.
 export const metadata: Metadata = {
-  title: "App",
-  openGraph: { type: "website", siteName: "App" },
+  title: "ELISE | Learn, Lead, Inspire",
+  description: "Meet ELISE, a student team turning medical knowledge into meaningful action.",
+  openGraph: { type: "website", siteName: "ELISE" },
   twitter: { card: "summary_large_image" },
 };
 
@@ -31,7 +34,7 @@ export default function RootLayout({
       <body className="min-h-dvh antialiased">
         {/* First stop in the tab order; visible only while focused. Point it at the
             id on each page's <main>. */}
-        <a
+        <a data-eid="sh_layout-1"
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-foreground focus:shadow-lg focus:outline-2 focus:outline-ring"
         >
